@@ -1,0 +1,55 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+
+    <style>
+        .child {
+            width: 140px;
+            height: 80px;
+            background-color: #14b8a6;
+            border: 3px solid #f472b6;
+            border-radius: 16px;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-family: sans-serif;
+            font-weight: bold;
+
+            position: relative;
+
+            animation-name: animation1;
+            animation-duration: 12s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes animation1 {
+            0% {
+                transform: translateX(0px) rotate(45deg);
+                background-color: blue;
+            }
+
+            100% {
+                transform: translateX(450px) rotate(85deg);
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="child">Box 1</div>
+
+</body>
+</html>

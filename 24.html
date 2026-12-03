@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            width: 600px;
+            height: 280px;
+            display: grid;
+            
+        }
+
+        .box1{
+            background-color: rgb(219, 14, 14);
+            grid-row: 2;
+            display: grid;
+            
+            padding: 10px;
+        }
+
+        .box1a {
+            background-color: rgb(53, 161, 53);
+        }
+
+        .box1b {
+            background-color: cornflowerblue;
+        }
+
+        .box2 {
+            background-color: rgb(40, 127, 8);
+            grid-row: 2;
+        }
+
+        .box3 {
+            background-color: rgb(53, 84, 175);
+            grid-row: 2;
+        }
+
+        .box {
+            padding: 15px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header"></div>
+
+        <div class="box box1">1
+            <div class="box1a">1a</div>
+            <div class="box1b">1b</div>
+        </div>
+
+        <div class="box box2">2</div>
+
+        <div class="box box3">3</div>
+
+    </div>
+
+</body>
+</html>
